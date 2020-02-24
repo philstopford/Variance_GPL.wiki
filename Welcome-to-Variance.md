@@ -45,6 +45,28 @@ Complex inter-layer Booleans can be used to generate contours for the simulation
 For the variation analysis, complex set-ups can be analyzed with Boolean equations : 
 ![](https://github.com/philstopford/Variance_GPL/blob/master/Documentation/images/geometric_equation.png)
 
+Analysis options include : 
+
+Area : 
+![](https://github.com/philstopford/Variance_GPL/blob/master/Documentation/images/areaCalc_1.png)
+
+Minimum area : 
+![](https://github.com/philstopford/Variance_GPL/blob/master/Documentation/images/areaCalc_2.png)
+
+Spacing : 
+![](https://github.com/philstopford/Variance_GPL/blob/master/Documentation/images/distanceCalc_1.png)
+![](https://github.com/philstopford/Variance_GPL/blob/master/Documentation/images/distanceCalc_2.png)
+
+Enclosure : 
+![](https://github.com/philstopford/Variance_GPL/blob/master/Documentation/images/distanceCalc_enclosure.png)
+![](https://github.com/philstopford/Variance_GPL/blob/master/Documentation/images/distanceCalc_enclosure_overlap.png)
+
+Chord lengths : 
+![](https://github.com/philstopford/Variance_GPL/blob/master/Documentation/images/chordCalc_2.png)
+
+Intersection angle : 
+![](https://github.com/philstopford/Variance_GPL/blob/master/Documentation/images/angleCalc_1.png)
+
 Custom variations can be applied on a per-input basis in the layers : 
 ![](https://github.com/philstopford/Variance_GPL/blob/master/Documentation/images/custom_RNG.png)
 ![](https://github.com/philstopford/Variance_GPL/blob/master/Documentation/images/custom_RNG_applied.png)
