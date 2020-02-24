@@ -81,3 +81,6 @@ Reverse calculations are supported to provide appropriate input ranges for a giv
 Simulations can be output to CSV files, as well as to SVG, GDSII or Oasis files for offline review analysis.
 
 Simulations can also be replayed in-tool to investigate fail cases : ![](https://github.com/philstopford/Variance_GPL/blob/master/Documentation/images/replay.png)
+
+There is also an implant shadowing calculation system : 
+![](https://github.com/philstopford/Variance_GPL/blob/master/Documentation/images/implant.png)
