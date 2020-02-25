@@ -25,7 +25,7 @@ and even contoured:
 ![](https://github.com/philstopford/Variance_GPL/blob/master/Documentation/images/gds_contour.png) with overlap merging ![](https://github.com/philstopford/Variance_GPL/blob/master/Documentation/images/gds_contour_merging.png)
 GDS and Oasis paths are also supported: ![](https://github.com/philstopford/Variance_GPL/blob/master/Documentation/images/gds_contour_path.png)
 
-GDS and Oasis files with DOE cells are also supported, such as those from Quilt or iDRM.
+GDS and Oasis files with DOE cells are also supported, such as those from [Quilt](https://github.com/philstopford/Quilt_GPL) or iDRM.
 ![](https://github.com/philstopford/Variance_GPL/blob/master/Documentation/images/gdsDOE_1.png)
 
 Multi-level noise can be applied : 
