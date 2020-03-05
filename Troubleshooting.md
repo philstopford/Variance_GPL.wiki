@@ -6,16 +6,19 @@ Recent releases moved the viewport to a new system based on a library called Vel
 
 You can force the use of a different option by passing --graphicsMode with one of the following values : 
 
-`"vulkan" : use vulkan`
-`"opengl" : use OpenGL`
-`"d3d11" : use Direct3D 11 (Windows-only)`
-`"metal" : use metal (macOS-only)`
+"vulkan" : use vulkan
+
+"opengl" : use OpenGL
+
+"d3d11" : use Direct3D 11 (Windows-only)
+
+"metal" : use metal (macOS-only)
 
 For example:
 
-Windows (editing shortcut, for example)
+### Windows (editing shortcut, for example)
 c:\Program Files\Variance421\Variance.exe --graphicsMode "opengl"
 
-Linux terminal:
+### Linux terminal:
 dotnet /opt/variance421/Variance.Gtk.dll --graphicsMode "opengl"
 
