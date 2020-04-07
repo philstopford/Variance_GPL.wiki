@@ -2,7 +2,7 @@ Variance is a production-proven, high performance 2D variation analysis tool. It
 
 Extensive documentation is available in the repository.
 
-This has been built with Visual Studio 2019 (Windows and macOS) and JetBrains Rider 2019.x on Linux.
+This has been built with Visual Studio 2019 for all platforms; JetBrains Rider 2019.x can also be used (based on testing).
 
 Internally, there is a sophisticated multi-threaded shape engine that can use internal primitives
 ![](https://github.com/philstopford/Variance_GPL/blob/master/Documentation/images/Sshape.png)
