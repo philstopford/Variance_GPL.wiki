@@ -1,6 +1,6 @@
 Variance is a production-proven, high performance 2D variation analysis tool. It runs under .NET Core 3.1 on all supported platforms, with a consistent GUI. A headless executable is also available for automation.
 
-Extensive documentation is available in the repository.
+Extensive documentation is available in the repository and available from the help menu when using the releases. 'Standalone' releases bundle all required libraries; other packages will require .NET Core 3.1 to be installed for the tool to launch (macOS is special here - those builds have the required code always integrated).
 
 This has been built with Visual Studio 2019 for all platforms; JetBrains Rider 2019.x can also be used (based on testing).
 
